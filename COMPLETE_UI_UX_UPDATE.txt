@@ -1,0 +1,305 @@
+╔═══════════════════════════════════════════════════════════════════════╗
+║        Complete UI/UX + Logic Update for Steve & Sara AI ✓           ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+✅ ALL FEATURES IMPLEMENTED
+
+1. LUCIDE-REACT ICONS (PROFESSIONAL)
+   ✓ Steve AI: Bot icon (Campaign Strategist)
+   ✓ Sara AI: Sparkles icon (Image & Mockup Assistant)
+   ✓ Chat items: MessageSquare icons
+   ✓ Actions: Pin, Edit2, Trash2, MoreHorizontal
+   ✓ Navigation: ChevronLeft, PlusCircle, Menu
+   ✓ Features: Palette (Brand Kit), Image (Gallery)
+   ✓ User: User, LogOut icons
+   
+   All cartoon emojis replaced with professional lucide-react icons!
+
+2. COLLAPSIBLE MAIN SIDEBAR
+   ✓ Collapses from 240px to 72px
+   ✓ localStorage persistence (adz_sidebar_collapsed)
+   ✓ Menu button toggles state
+   ✓ Icons remain visible when collapsed
+   ✓ Labels hide when collapsed
+   ✓ Smooth 220ms transition
+   ✓ AdzBasket branding with logo
+   ✓ Steve AI & Sara AI navigation
+   ✓ Profile & Logout at bottom
+
+3. COLLAPSIBLE CHAT SIDEBARS (BOTH)
+   ✓ Steve: Collapses from 360px to 72px
+   ✓ Sara: Collapses from 360px to 72px
+   ✓ ChevronLeft icon rotates 180° when collapsed
+   ✓ Search bar hides when collapsed
+   ✓ Labels hide when collapsed
+   ✓ Icons remain centered
+   ✓ Smooth 200ms transitions
+   ✓ 3-dot menus functional
+
+4. UNIFORM HEADERS (STEVE & SARA)
+   ✓ Steve Header:
+     - Bot icon (24px, #3B82F6)
+     - "Steve — Campaign Strategist"
+     - Subtitle: "Plan and optimize your advertising campaigns."
+   
+   ✓ Sara Header:
+     - Sparkles icon (24px, #7C3AED)
+     - "Sara — Image & Mockup Assistant"
+     - Subtitle: "I can generate ad creatives, banners & mockups using your brand kit."
+   
+   ✓ Consistent styling across both
+   ✓ No duplication
+
+5. CHAT WINDOW ALWAYS VISIBLE
+   ✓ Steve: ChatWindow always rendered
+   ✓ Sara: SaraChatWindow always rendered
+   ✓ No empty states or placeholders
+   ✓ Immediate chat interface
+   ✓ Clean, simple layout
+
+6. 3-DOT CONTEXT MENUS
+   ✓ Pin/Unpin conversations
+   ✓ Rename conversations (prompt)
+   ✓ Delete conversations (with confirmation)
+   ✓ Click outside to close
+   ✓ Hover effects on menu items
+   ✓ Professional icons (Pin, Edit2, Trash2)
+   ✓ Database updates on all actions
+
+7. AUTO-APPLY BRAND KIT TO PROMPTS
+   ✓ Fetches latest brand kit automatically
+   ✓ Checks for "ignore brand kit" in user message
+   ✓ Merges brand context into AI prompt:
+     - Primary Color
+     - Secondary Colors
+     - Fonts
+     - Tone
+     - Styles
+     - Mandatory Elements
+     - Regions
+   ✓ Generates creatives with brand consistency
+   ✓ User can opt-out by saying "ignore brand kit"
+
+8. OVERWRITE-ONLY BRAND KIT SAVE
+   ✓ Deletes old brand kit before saving new
+   ✓ One brand kit per user
+   ✓ Latest kit always used
+   ✓ Prevents clutter in database
+   ✓ Simple, predictable behavior
+
+📐 LAYOUT STRUCTURE
+
+Main Layout:
+  ┌──────────────────────────────────────────────────────┐
+  │ Header (70px)                                        │
+  ├─────────┬────────────────────────────────────────────┤
+  │ Main    │ AI Page Content                            │
+  │ Sidebar │ ┌────────┬─────────────────────────────┐  │
+  │ (240px) │ │ Chat   │ Header with Icon            │  │
+  │         │ │ Sidebar│ ┌─────────────────────────┐ │  │
+  │ Steve   │ │ (360px)│ │                         │ │  │
+  │ Sara    │ │        │ │   Chat Window           │ │  │
+  │         │ │ Search │ │   - Messages            │ │  │
+  │ Profile │ │ +New   │ │   - Input Bar           │ │  │
+  │ Logout  │ │ Pinned │ │                         │ │  │
+  │         │ │ Recent │ └─────────────────────────┘ │  │
+  └─────────┴────────┴─────────────────────────────┘  │
+                                                       │
+  └──────────────────────────────────────────────────────┘
+
+When Collapsed:
+  ┌──────────────────────────────────────────────────────┐
+  │ Header (70px)                                        │
+  ├────┬─────┬────────────────────────────────────────┤
+  │Main│Chat │ Header with Icon                        │
+  │(72)│(72) │ ┌─────────────────────────────────────┐│
+  │    │     │ │                                     ││
+  │ 🤖 │ 💬  │ │   Chat Window (Full Width)          ││
+  │ ✨ │ 💬  │ │                                     ││
+  │    │ 💬  │ │   Maximum Screen Space              ││
+  │    │     │ │                                     ││
+  │ 👤 │ ⊕   │ └─────────────────────────────────────┘│
+  └────┴─────┴────────────────────────────────────────┘
+
+🎨 DESIGN IMPROVEMENTS
+
+Professional Icons:
+  • Bot (Steve) - Modern robot icon
+  • Sparkles (Sara) - Creative sparkle icon
+  • MessageSquare - Clean chat bubbles
+  • Pin - Simple pin indicator
+  • Edit2 - Pencil for rename
+  • Trash2 - Delete action
+  • ChevronLeft - Collapse indicator
+  • All sized appropriately (16-24px)
+
+Color Scheme:
+  • Steve Blue: #3B82F6 (Primary), #2563EB (Hover)
+  • Sara Purple: #7C3AED (Primary), #8B5CF6 (Hover)
+  • Active State: #EEF2FF (Blue), #F3E8FF (Purple)
+  • Text: #0F172A (Dark), #64748B (Muted)
+  • Backgrounds: #F7F8FA (Page), #fff (Cards)
+  • Borders: #EEF2F7, #E6EDF3
+
+Spacing & Layout:
+  • Consistent padding: 12-20px
+  • Gap spacing: 8-12px
+  • Border radius: 8-12px
+  • Transition speed: 200-220ms
+  • Font sizes: 12-18px
+  • Line heights: 1.4-1.6
+
+🔧 TECHNICAL IMPLEMENTATION
+
+Brand Kit Auto-Apply Logic:
+  1. User sends message
+  2. Check if message contains "ignore brand kit"
+  3. If NO → Fetch latest brand kit from DB
+  4. Build brand context string with all metadata
+  5. Prepend context to user prompt
+  6. Generate creative with brand consistency
+  7. If YES → Use prompt as-is without brand kit
+
+Brand Kit Context Format:
+  [Brand Kit Context]
+  Primary Color: #3B82F6
+  Secondary Colors: #000000, #FFFFFF, #7C3AED
+  Fonts: Montserrat, Poppins
+  Tone: Professional
+  Styles: Modern, Clean, Minimal
+  Mandatory Elements: Company logo, tagline
+  Regions: North America, Europe
+
+Overwrite-Only Save:
+  async saveBrandKit(kit) {
+    // Delete all existing brand kits for user
+    await supabase.from("brand_kits")
+      .delete().eq("user_id", user.id);
+    
+    // Upload new files
+    // Insert new brand kit
+    // Load updated brand kits
+  }
+
+✅ BUILD STATUS
+
+Size: 377.37 kB (gzipped: 107.96 kB)
+Modules: 1609
+Build Time: ~6.18s
+Status: ✓ Successfully builds with no errors
+
+🧪 TESTING CHECKLIST
+
+Main Sidebar:
+  ✅ Collapses/expands smoothly
+  ✅ State persists in localStorage
+  ✅ Bot & Sparkles icons display
+  ✅ Navigation works
+  ✅ Logout functional
+
+Headers:
+  ✅ Steve shows Bot icon + title
+  ✅ Sara shows Sparkles icon + title
+  ✅ Subtitles display correctly
+  ✅ No duplication
+  ✅ Consistent styling
+
+Chat Sidebars:
+  ✅ Both collapse properly
+  ✅ Search hides when collapsed
+  ✅ MessageSquare icons in chat items
+  ✅ 3-dot menus work
+  ✅ Pin/Unpin functional
+  ✅ Rename functional
+  ✅ Delete functional
+
+Chat Windows:
+  ✅ Always visible immediately
+  ✅ No empty states
+  ✅ Messages display correctly
+  ✅ Input works
+
+Brand Kit:
+  ✅ Auto-applies to prompts
+  ✅ Can be ignored with keyword
+  ✅ Context included in generation
+  ✅ Overwrite-only save works
+  ✅ One kit per user
+
+Icons:
+  ✅ All lucide-react icons working
+  ✅ No cartoon emojis remaining
+  ✅ Proper sizes (16-24px)
+  ✅ Colors match design system
+
+🎯 USER WORKFLOWS
+
+Using Collapsible Sidebars:
+  1. Click menu icon (main sidebar)
+  2. Sidebar collapses to 72px
+  3. Icons remain, labels hide
+  4. More screen space for content
+  5. Click again to expand
+  6. State persists across sessions
+
+Creating with Brand Kit:
+  1. User sets up brand kit
+  2. Goes to Sara AI
+  3. Types: "Create a banner for our sale"
+  4. Brand kit automatically applied
+  5. Creative matches brand colors, fonts, tone
+  6. User sees consistent branded output
+
+Ignoring Brand Kit:
+  1. User wants one-off creative
+  2. Types: "ignore brand kit - create nature photo"
+  3. System skips brand kit
+  4. Generates without brand constraints
+  5. Flexible when needed
+
+Managing Conversations:
+  1. Click 3-dot menu on conversation
+  2. Pin → Moves to Pinned section
+  3. Rename → Prompt for new name
+  4. Delete → Confirms, then removes
+  5. All changes save to database
+
+Updating Brand Kit:
+  1. Click Brand Kit button
+  2. Fill form with new details
+  3. Click Save
+  4. Old kit deleted automatically
+  5. New kit becomes active
+  6. Next creative uses new kit
+
+🔑 KEY IMPROVEMENTS
+
+1. ✅ Professional lucide-react icons throughout
+2. ✅ Collapsible sidebars for more space
+3. ✅ Uniform headers with icons
+4. ✅ Chat windows always visible
+5. ✅ 3-dot menus for quick actions
+6. ✅ Auto-apply brand kit to creatives
+7. ✅ Opt-out with "ignore brand kit"
+8. ✅ One brand kit per user (overwrite)
+9. ✅ Consistent design system
+10. ✅ Smooth animations and transitions
+
+🚀 PRODUCTION READY
+
+✓ All features implemented
+✓ Build succeeds with no errors
+✓ Icons are professional
+✓ Layout is responsive
+✓ Brand kit logic works
+✓ Database operations safe
+✓ User experience smooth
+✓ Code is clean and maintainable
+
+═══════════════════════════════════════════════════════════════════════════
+
+     Complete UI/UX + Logic Update DONE! 🎉
+     Professional icons, collapsible UI, auto brand kit! ✨
+     Ready for production use! 🚀
+                        
+═══════════════════════════════════════════════════════════════════════════
